@@ -1,0 +1,49 @@
+Nord Coffee
+Premium HTML Landing Page Template
+
+Copyright © 2026 NOVR Studio.
+All rights reserved.
+
+--------------------------------------------------
+LICENSE
+--------------------------------------------------
+
+This template is licensed for personal and commercial use
+for one (1) end product or client project.
+
+You are allowed to:
+
+✔ Use this template for one personal website.
+✔ Use this template for one commercial/client project.
+✔ Modify the HTML, CSS, JavaScript, images, and other assets.
+✔ Customize the design to fit your brand.
+
+You are NOT allowed to:
+
+✘ Resell this template.
+✘ Redistribute this template.
+✘ Share the source files publicly.
+✘ Upload this template to any marketplace or repository.
+✘ Claim this template as your own work.
+✘ Include this template in another product for resale.
+
+--------------------------------------------------
+SUPPORT
+--------------------------------------------------
+
+If you have any questions or need assistance,
+please contact:
+
+Email:
+support@novrstudio.com
+
+Website:
+NOVR Studio
+
+--------------------------------------------------
+THANK YOU
+--------------------------------------------------
+
+Thank you for purchasing Nord Coffee.
+
+Designed and developed by NOVR Studio.
