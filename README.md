@@ -1,36 +1,45 @@
-# ☕ Nord Coffee
+# Nord Coffee
 
 Premium HTML Landing Page Template for Coffee Shops & Cafés.
 
-Designed and developed by **NOVR Studio**.
+Designed & developed by **NOVR Studio**.
 
 ---
 
-## ✨ Features
+## Overview
 
-- Fully Responsive Design
-- HTML5 & CSS3
+Nord Coffee is a modern, elegant, and fully responsive HTML template crafted for coffee shops, cafés, roasteries, and premium beverage brands.
+
+Built with clean HTML, CSS, and vanilla JavaScript — lightweight, fast, and easy to customize without any frameworks.
+
+---
+
+## Features
+
+- Fully Responsive
+- HTML5 + CSS3
 - Vanilla JavaScript
-- Loading Screen Animation
-- Scroll Progress Bar
+- Modern Minimal Design
+- SEO Friendly
+- Dark Mode Toggle
 - Sticky Navigation
-- Mobile Navigation
-- Dark / Light Mode
-- Reveal on Scroll Animation
+- Scroll Progress Bar
+- Loading Screen
+- Gallery Section
 - Testimonial Slider
 - FAQ Accordion
-- SEO Friendly
-- Clean & Well Structured Code
+- Smooth Scroll Animation
 - Easy Customization
-- Cross Browser Compatible
+- Well Organized Files
 
 ---
 
-## 📂 Folder Structure
+## Folder Structure
 
-```text
+```
 Nord Coffee/
 │
+├── index.html
 ├── assets/
 │   ├── css/
 │   │   ├── style.css
@@ -39,117 +48,150 @@ Nord Coffee/
 │   ├── js/
 │   │   └── main.js
 │   │
-│   ├── images/
-│   │   ├── hero/
-│   │   ├── about/
-│   │   ├── menu/
-│   │   ├── gallery/
-│   │   ├── testimonials/
-│   │   ├── logo/
-│   │   └── favicon/
-│   │
-│   └── fonts/
+│   └── images/
+│       ├── hero/
+│       ├── gallery/
+│       ├── menu/
+│       ├── logo/
+│       ├── favicon/
+│       └── testimonials/
 │
 ├── documentation/
+│   ├── index.html
+│   ├── assets/
+│   └── images/
 │
-├── index.html
-├── README.md
-└── LICENSE.txt
+├── LICENSE.txt
+└── README.md
 ```
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 1. Download and extract the template.
-2. Open the project folder in Visual Studio Code.
-3. Launch `index.html` using **Live Server** or open it directly in your browser.
+2. Open the project folder using **Visual Studio Code**.
+3. Open **index.html** with your browser or use the **Live Server** extension.
+
+No installation or build tools required.
 
 ---
 
-## 🎨 Customization
+## Customization
 
-### Change Logo
+### Logo
 
-Replace the logo inside:
+Replace the logo files inside:
 
-```text
+```
 assets/images/logo/
 ```
 
 ---
 
-### Change Colors
+### Images
 
-Edit the CSS variables located at the top of:
+Replace images inside:
 
-```text
+```
+assets/images/
+```
+
+Keep the same filenames if you don't want to update the HTML.
+
+---
+
+### Colors
+
+Edit the CSS variables inside:
+
+```
 assets/css/style.css
 ```
 
-Example:
-
 ```css
 :root{
-  --primary:#2E2018;
-  --accent:#D8B98A;
+    --primary:#2E2018;
+    --accent:#C7A17A;
 }
 ```
 
 ---
 
-### Change Images
+### Typography
 
-Replace images inside:
+Fonts used:
 
-```text
-assets/images/
-```
+- DM Serif Display
+- Manrope
 
----
-
-### Change Content
-
-Edit the text inside:
-
-```text
-index.html
-```
+You can change them in the `<head>` section of `index.html`.
 
 ---
 
-## 🌐 Browser Support
+## Browser Support
 
 - Google Chrome
 - Microsoft Edge
 - Mozilla Firefox
 - Safari
-- Opera
 
 ---
 
-## 📄 License
+## Documentation
 
-This template is licensed for one end product.
+Complete documentation is included inside:
 
-Redistribution, resale, or uploading this template to another marketplace is prohibited.
+```
+documentation/
+```
 
-See **LICENSE.txt** for complete details.
+Open:
 
----
-
-## 💬 Support
-
-If you need assistance, feel free to contact:
-
-**Email**
-
-support@novrstudio.com
+```
+documentation/index.html
+```
 
 ---
 
-## ❤️ Created by NOVR Studio
+## Support
+
+For template support, bug reports, or questions:
+
+📧 **novrstudio.id@gmail.com**
+
+Instagram:
+
+https://instagram.com/marcell_adriann
+
+---
+
+## Credits
+
+Fonts
+
+- Google Fonts
+
+Images
+
+- Unsplash (Demo Images)
+
+Icons
+
+- Custom SVG Icons
+
+---
+
+## Version
+
+Current Version
+
+```
+v1.0.0
+```
+
+---
 
 Thank you for purchasing **Nord Coffee**.
 
-Enjoy building beautiful coffee websites.
+Crafted with ☕ by **NOVR Studio**

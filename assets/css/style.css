@@ -730,17 +730,22 @@ html[data-theme="dark"] .theme-switch .knob {
 .footer ul li a { font-size: 14.5px; color: var(--muted); transition: color 0.3s var(--ease); }
 .footer ul li a:hover { color: var(--primary); }
 
-.footer-social { display: flex; gap: 12px; margin-top: 4px; flex-wrap: wrap; }
-.social-icon {
-  width: 40px; height: 40px;
-  border-radius: 50%;
-  border: 1px solid color-mix(in srgb, var(--heading) 15%, transparent);
-  display: flex; align-items: center; justify-content: center;
-  color: var(--heading);
-  transition: background 0.3s var(--ease), color 0.3s var(--ease), transform 0.3s var(--ease);
+.footer-social{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-top:14px;
 }
-.social-icon svg { width: 17px; height: 17px; }
-.social-icon:hover { background: var(--primary); color: var(--white); transform: translateY(-3px); }
+.footer-social a{
+    color:var(--muted);
+    text-decoration:none;
+    font-size:15px;
+    transition:.3s ease;
+}
+.footer-social a:hover{
+    color:var(--accent);
+    transform:translateX(4px);
+}
 
 .footer-legal { display: flex; gap: 20px; }
 .footer-legal a { color: var(--muted); transition: color 0.3s var(--ease); }

@@ -1,49 +1,54 @@
 Nord Coffee
-Premium HTML Landing Page Template
 
 Copyright © 2026 NOVR Studio.
-All rights reserved.
+All Rights Reserved.
 
---------------------------------------------------
+----------------------------------------------------
 LICENSE
---------------------------------------------------
+----------------------------------------------------
 
-This template is licensed for personal and commercial use
-for one (1) end product or client project.
+Thank you for purchasing Nord Coffee.
+
+This template is licensed for one (1) end product only.
 
 You are allowed to:
 
-✔ Use this template for one personal website.
-✔ Use this template for one commercial/client project.
-✔ Modify the HTML, CSS, JavaScript, images, and other assets.
-✔ Customize the design to fit your brand.
+✔ Use the template for one personal project.
+✔ Use the template for one commercial project.
+✔ Modify the HTML, CSS, JavaScript, and images to suit your needs.
+✔ Remove demo content and replace it with your own.
 
 You are NOT allowed to:
 
 ✘ Resell this template.
-✘ Redistribute this template.
-✘ Share the source files publicly.
-✘ Upload this template to any marketplace or repository.
+✘ Redistribute the source files.
+✘ Share the template publicly.
+✘ Upload this template to marketplaces or repositories.
 ✘ Claim this template as your own work.
-✘ Include this template in another product for resale.
+✘ Sell modified versions of this template.
 
---------------------------------------------------
+----------------------------------------------------
+DEMO ASSETS
+----------------------------------------------------
+
+Images used in the live demo are for preview purposes only.
+
+Please replace them with your own images before publishing your website.
+
+----------------------------------------------------
 SUPPORT
---------------------------------------------------
-
-If you have any questions or need assistance,
-please contact:
+----------------------------------------------------
 
 Email:
-support@novrstudio.com
+novrstudio.id@gmail.com
 
-Website:
+Instagram:
+https://instagram.com/marcell_adriann
+
+----------------------------------------------------
+
+Designed and developed by
+
 NOVR Studio
 
---------------------------------------------------
-THANK YOU
---------------------------------------------------
-
-Thank you for purchasing Nord Coffee.
-
-Designed and developed by NOVR Studio.
+Built to be remembered.
